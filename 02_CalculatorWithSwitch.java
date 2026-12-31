@@ -1,0 +1,4 @@
+import java.util.*;
+public class CalculatorWithSwitch {
+ public static void main(String[]x){Scanner s=new Scanner(System.in);System.out.print("Enter two integers: ");int a=s.nextInt(),b=s.nextInt();System.out.print("Operator: ");char op=s.next().charAt(0);switch(op){case '+':System.out.println(a+b);break;case '-':System.out.println(a-b);break;case '*':System.out.println(a*b);break;case '/':if(b==0)System.out.println("Division by zero");else System.out.println(a/(double)b);break;case '%':if(b==0)System.out.println("Division by zero");else System.out.println(a%b);break;default:System.out.println("Invalid operator");}}
+}

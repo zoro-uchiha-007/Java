@@ -1,0 +1,4 @@
+import java.util.*;
+public class NumberPropertyAnalyzer {
+ public static void main(String[]x){Scanner s=new Scanner(System.in);System.out.print("Number: ");int n=s.nextInt();System.out.println("1.Sign 2.Even/Odd 3.Divisible by 5 4.Palindrome");int c=s.nextInt();switch(c){case 1:System.out.println(n>0?"Positive":n<0?"Negative":"Zero");break;case 2:System.out.println(n%2==0?"Even":"Odd");break;case 3:System.out.println(n%5==0?"Divisible by 5":"Not divisible by 5");break;case 4:int t=Math.abs(n),r=0;while(t>0){r=r*10+t%10;t/=10;}if(n<0)r=-r;System.out.println(n==r?"Palindrome":"Not palindrome");break;default:System.out.println("Invalid choice");}}
+}
